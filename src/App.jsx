@@ -53,6 +53,7 @@ placeholder='password'
 readOnly
  
 ref={passwordRef}
+// git remote add origin git@github.com:brajesh9329/PassworGenerator.git
 
 
 />
